@@ -1,0 +1,13 @@
+fastapi
+streamlit
+pydantic
+python-dotenv
+pypdf
+langchain-chroma
+langchain-text-splitters>=0.3
+chromadb>=0.5
+torch
+langgraph
+langchain-openai
+requests>=2.31.0
+pytest>=8.0.0
