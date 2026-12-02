@@ -1,0 +1,13 @@
+decision_id,context,option_selected,alternatives_considered,rationale,outcome_or_caution
+TD-001,New Java banking APIs,Java with Spring Boot,Node.js; .NET,Existing Java skills and mature enterprise ecosystem,Validate runtime and support versions
+TD-002,Python AI orchestration service,Python with FastAPI,Flask; Java service,Python ecosystem supports AI libraries and typed API development,Define service boundaries and authentication
+TD-003,Relational transaction data,PostgreSQL or approved enterprise RDBMS,Document database,Strong transactions and relational integrity,Choose based on enterprise platform standards
+TD-004,Distributed cache,Redis,In-memory local cache,Shared low-latency cache with TTL support,Plan eviction and sensitive-data handling
+TD-005,Asynchronous integration,Kafka or managed event broker,Direct synchronous calls,Decouples producers and consumers for event workflows,Requires schema and consumer operations
+TD-006,Container packaging,Docker,VM-only packaging,Consistent build and runtime packaging,Apply image scanning and patching
+TD-007,Container orchestration,Kubernetes or managed equivalent,Manual container deployment,Scaling and workload orchestration,Operational complexity requires platform skills
+TD-008,Frontend for internal dashboard,React,Angular; server-rendered UI,Component ecosystem and team familiarity,Confirm accessibility and support standards
+TD-009,API contract,OpenAPI,Unstructured wiki-only contract,Machine-readable API documentation and client generation,Keep contract synchronized with implementation
+TD-010,CI pipeline,Azure DevOps or Jenkins,Manual deployment,Automated repeatable build and release controls,Integrate tests and security gates
+TD-011,Observability,OpenTelemetry-compatible telemetry,Logs only,Correlates traces metrics and logs across services,Protect sensitive attributes in telemetry
+TD-012,Vector search for prototype,ChromaDB,FAISS; managed vector DB,Simple local persistence for a learning prototype,Reassess scale and access control for production

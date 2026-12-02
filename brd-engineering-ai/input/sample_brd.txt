@@ -1,0 +1,75 @@
+
+BUSINESS REQUIREMENTS DOCUMENT
+
+Project Name: Digital Loan Origination System
+
+1. Business Objective
+
+The bank wants to introduce a digital loan origination
+platform to allow customers to apply for personal loans
+through its mobile and web banking applications.
+
+The platform should reduce manual processing and improve
+the customer loan application experience.
+
+2. Scope
+
+In Scope:
+- Customer loan application submission.
+- Customer identity verification.
+- Document upload.
+- Loan application status tracking.
+- Integration with the bank's existing loan processing system.
+
+Out of Scope:
+- Credit policy changes.
+- Changes to the core banking system.
+
+3. Functional Requirements
+
+FR-001:
+Customers should be able to submit personal loan applications
+through mobile and web banking.
+
+FR-002:
+Customers should be able to upload identity and income documents.
+
+FR-003:
+The system should allow customers to track their loan
+application status.
+
+FR-004:
+The system should integrate with the existing loan processing
+system.
+
+4. Non-Functional Requirements
+
+NFR-001:
+The loan application process should be available 99.9%
+of the time.
+
+NFR-002:
+The application should support 5,000 concurrent users.
+
+NFR-003:
+Loan application processing should complete within 2 minutes.
+
+NFR-004:
+Customer information must be protected using encryption.
+
+5. Assumptions
+
+- Customers already have active bank accounts.
+- Existing mobile and web banking authentication will be reused.
+
+6. Open Questions
+
+- The exact document formats supported for uploads are not defined.
+- The expected response time of the existing loan processing
+  system is not specified.
+- The retention period for uploaded documents is not defined.
+
+7. Project Constraints
+
+The solution must integrate with existing bank systems.
+The solution should follow the bank's security standards.

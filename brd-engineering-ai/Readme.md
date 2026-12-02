@@ -1,0 +1,1 @@
+#python -m app.main input\sample_brd.txt

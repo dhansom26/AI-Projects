@@ -1,0 +1,9 @@
+project_type,domain,complexity,team_size,duration_weeks,variance_weeks,notes
+Digital loan origination,banking,medium,8,24,3,Includes bureau integration and manual underwriting
+Real-time payments integration,banking,high,10,32,5,External network certification and reconciliation
+Customer onboarding portal,banking,medium,7,20,2,Identity verification and document upload
+Retail order management,retail,high,9,28,4,Inventory and payment integrations
+Internal reporting portal,enterprise,low,4,10,1,Limited integrations and standard reporting
+Fleet tracking platform,transportation,high,8,26,4,Device ingestion and map integration
+Airline disruption notifications,aviation,medium,6,18,2,Event-driven notifications and operations dashboard
+API modernization,enterprise,medium,7,22,3,Incremental migration with compatibility layer
